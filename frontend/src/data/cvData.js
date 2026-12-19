@@ -18,7 +18,7 @@ export const cvData = {
     socials: [
       {
         label: 'LinkedIn',
-        href: 'https://www.linkedin.com/',
+        href: 'https://www.linkedin.com/in/wlisses-fernando-dos-santos-3b3971362',
         type: 'linkedin',
       },
       {
