@@ -337,7 +337,7 @@ h1 {
   margin-bottom: 8px;
   font-family: Manrope, sans-serif;
   font-size: 1.25rem;
-  color: var(--white);
+  color: var(--text);
 }
 
 .stats-grid span,
