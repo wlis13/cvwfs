@@ -28,7 +28,7 @@ export const cvData = {
       },
       {
         label: 'WhatsApp',
-        href: 'https://wa.me/',
+        href: 'https://wa.me/351938308435',
         type: 'whatsapp',
       },
       {
