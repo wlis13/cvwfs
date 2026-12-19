@@ -23,7 +23,7 @@ export const cvData = {
       },
       {
         label: 'GitHub',
-        href: 'https://github.com/',
+        href: 'https://github.com/wlis13',
         type: 'github',
       },
       {
@@ -181,13 +181,13 @@ export const cvData = {
   ],
   projects: [
     {
-      name: 'GestorObras',
-      headline: 'App mobile para gestão de obras, materiais e relatórios técnicos.',
+      name: 'Gestor Obras',
+      headline: 'App mobile multi-empresa para gestão de obras, serviços, materiais e finanças.',
       description:
-        'Aplicação mobile ainda em desenvolvimento, disponível apenas como arquivo .APK, construída para aproximar escritório e campo com registro de informações, autenticação, PDFs e apoio de IA.',
+        'Aplicativo Android em uso para empresas de obras e serviços: cada empresa enxerga só os seus dados, com orçamentos e PDFs, módulo de Finanças restrito ao administrador, área de cursos, catálogo de materiais com fichas técnicas, assistente de IA por empresa e login persistente no aparelho.',
       image: gestorObrasBackground,
-      tech: ['React Native', 'Expo', 'Supabase', 'APK', 'Em desenvolvimento'],
-      links: [{ label: 'APK em desenvolvimento', href: null }],
+      tech: ['React Native', 'Expo', 'Supabase', 'Android', 'IA'],
+      links: [{ label: 'Baixar o aplicativo', href: 'https://gestor-obras-app.vercel.app' }],
     },
     {
       name: 'GFS Agrolife Company',
